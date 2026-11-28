@@ -47,6 +47,9 @@ proxmox:
             unifi:
               hosts:
                 unifi.srv.home.local.koval.net:
+            unifios:
+              hosts:
+                unifios.srv.home.local.koval.net:
             coolify:
               hosts:
                 coolify.srv.home.local.koval.net:
